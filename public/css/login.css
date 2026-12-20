@@ -1,0 +1,110 @@
+body {
+    background-image: url('/images/bgg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+.login-card{
+    border:none;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.login-header{
+    background: white;
+
+    color:rgb(6, 6, 6);
+
+    padding:30px;
+
+    text-align:center;
+}
+
+.logo {
+    width: 200px;
+    height: auto;
+    display: block;
+    margin: 0 auto 20px;
+}
+
+.input-line{
+    border-bottom: 1px solid #d6dbe5;
+}
+
+.btn-login{
+    font-weight: 600;
+    padding: 10px;
+    background-color: brown;
+    border: none !important;
+    color: white;
+}
+
+.btn-login:hover{
+    background-color: #8b1e1e;
+    border: none !important;
+}
+
+.form-label{
+    font-weight: 600;
+    color: #5f6f89;
+    margin-bottom: 8px;
+}
+
+.form-control {
+    border-right: none;
+    border-radius: 10px 0 0 10px !important;
+}
+
+.custom-input{
+    flex: 1;
+    border: none !important;
+    background: transparent;
+    box-shadow: none !important;
+}
+
+.custom-input:focus{
+    border: none;
+    border-bottom: 1px solid #ff7363;
+    box-shadow: none !important;
+}
+
+.password-wrapper{
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #d6dbe5;
+}
+
+.password-toggle{
+    border: none;
+    background: transparent;
+}
+
+.password-toggle:focus{
+    outline: none;
+    box-shadow: none;
+}
+
+.btn-login:focus,
+.btn-login:active{
+    border: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+.form-control{
+    border: none !important;
+    border-bottom: 1px solid #d6dbe5 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    padding-left: 0;
+}
+
+.form-control:focus{
+    box-shadow: none !important;
+    border-bottom: 2px solid #ff6363 !important;
+}
+.form-select{
+    border-radius:10px;
+}
